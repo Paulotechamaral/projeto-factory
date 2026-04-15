@@ -1,4 +1,4 @@
-import model.Personagem;
+package factory.model;
 
 public class PersonagemFactory {
 
