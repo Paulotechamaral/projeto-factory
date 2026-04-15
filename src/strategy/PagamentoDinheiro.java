@@ -8,7 +8,7 @@ public class PagamentoDinheiro implements MetodoPagamento {
 
         System.out.println("Pagamento em dinheiro");
         System.out.println("Desconto de 10% aplicado: R$" + desconto);
-        System.out.println("Valor final: R$" + valorFinal);
+        System.out.println("Valor final: R$-" + valorFinal);
         return false;
     }
 }
